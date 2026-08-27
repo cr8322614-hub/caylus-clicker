@@ -1,0 +1,2 @@
+# caylus-clicker
+auto clicker
